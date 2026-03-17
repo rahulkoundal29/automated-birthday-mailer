@@ -4,18 +4,19 @@ import smtplib
 import time
 import os
 load_dotenv()
-# password = os.environ.get("GMAIL_PASSWORD")
-# if not password:
-#     raise ValueError("GMAIL_PASSWORD environment variable not set!")
+
+
 name = "Rahul"
-receiver_email = "rahulkoundal297@gmail.com"
+receiver_email = "reciever@gmail.com"
 receiver_dob = "03-16" 
 send_hour = 17
 send_min = 27
 
 
-sender_email = "rahulkoundal119@gmail.com"
+sender_email = "sender@gmail.com"
 password = os.environ.get("GMAIL_PASSWORD")
+if not password:
+    raise ValueError("GMAIL_PASSWORD environment variable not set!")
 
 while True:
     now = datetime.now()
